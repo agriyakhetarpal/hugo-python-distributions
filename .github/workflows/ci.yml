@@ -31,7 +31,7 @@ jobs:
           persist-credentials: false
 
       - name: Run style checks
-        uses: j178/prek-action@v3.1.0
+        uses: j178/prek-action@v3.1.1
 
   lockfile:
     name: actions-lockfile
