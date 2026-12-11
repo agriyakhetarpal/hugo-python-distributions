@@ -18,8 +18,8 @@ import tarfile
 import urllib.request
 from pathlib import Path
 
-GO_VERSION = "1.27.4"
-GO_LINUX_ARM_SHA256 = "e50964c41c6e187375387939e2f380de7250eba44e2259dfeb75c540d9d585c3"
+GO_VERSION = "1.27.5"
+GO_LINUX_ARM_SHA256 = "405cb7f96e3be002c3751cff0ee4ac18a64358e3bb7c4a33321e91efbaca8b66"
 
 GO_LINUX_ARM_FILENAME = f"go{GO_VERSION}.linux-armv6l.tar.gz"
 GO_LINUX_ARM_URL = f"https://go.dev/dl/{GO_LINUX_ARM_FILENAME}"
