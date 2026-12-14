@@ -19,7 +19,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "38633d9dcfcefeec97cfd6ca7d3466f08dd696d4"  # frozen: v0.17.7
+    rev: "38633d9dcfcefeec97cfd6ca7d3466f08dd696d4" # frozen: v0.17.7
     hooks:
       - id: ruff-check
         args: ["--fix", "--show-fixes"]
@@ -39,7 +39,7 @@ repos:
         args: ["--skip=CODE_OF_CONDUCT.md"]
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: "95bfc3e4fe1aaeb838617a6f0c949684b2b84e91"  # frozen: v3.10.3
+    rev: "95bfc3e4fe1aaeb838617a6f0c949684b2b84e91" # frozen: v3.10.3
     hooks:
       - id: prettier
         files: \.(html|md|toml|yml|yaml)
