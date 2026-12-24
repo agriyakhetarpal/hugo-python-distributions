@@ -31,7 +31,7 @@ jobs:
           persist-credentials: false
 
       - name: Run style checks
-        uses: j178/prek-action@v3.1.1
+        uses: j178/prek-action@v3.1.2
 
   lockfile:
     name: actions-lockfile
@@ -63,7 +63,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.14"
           activate-environment: true
@@ -103,7 +103,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -143,7 +143,7 @@ jobs:
         if: matrix.runs-on == 'ubuntu-latest'
         # can't repair arm64 wheels on Linux x86_64 right now
         # auditwheel repair --plat manylinux_2_28_aarch64 -w wheelhouse/ dist/*.whl
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -164,7 +164,7 @@ jobs:
         # do not need to do that manually unless we use setup-python instead.
       - name: Build binary distribution (wheel) on Windows (i686)
         if: matrix.runs-on == 'windows-latest' && matrix.architecture == 'i686'
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -187,7 +187,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.14"
 
