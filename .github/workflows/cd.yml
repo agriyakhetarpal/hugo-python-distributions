@@ -61,7 +61,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -85,7 +85,7 @@ jobs:
           submodules: recursive
 
       - name: Build binary distribution (wheel) on Windows (arm64)
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_ARCHS_WINDOWS: ARM64
 
@@ -108,7 +108,7 @@ jobs:
           submodules: recursive
 
       - name: Build binary distribution (wheel) on Windows (i686)
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_ARCHS_WINDOWS: x86
 
@@ -130,7 +130,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -153,7 +153,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -185,7 +185,7 @@ jobs:
           image: tonistiigi/binfmt:qemu-v8.1.5
 
       - name: Build binary distribution (wheel) on Linux (s390x)
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_ARCHS_LINUX: s390x
 
@@ -212,7 +212,7 @@ jobs:
           platforms: all
 
       - name: Build binary distribution (wheel) on Linux (ppc64le)
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_ARCHS_LINUX: ppc64le
 
@@ -234,7 +234,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
@@ -257,7 +257,7 @@ jobs:
           persist-credentials: false
           submodules: recursive
 
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         with:
           package-dir: .
           output-dir: wheelhouse
